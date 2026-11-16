@@ -6,7 +6,7 @@
 
 | 规则 | 用途 | 默认策略 |
 | --- | --- | --- |
-| [AI.list](AI.list) | OpenAI、Gemini、Claude、Grok、Muse、OpenRouter 等 AI 服务 | proxy |
+| [AI.list](AI.list) | OpenAI、Gemini、NotebookLM、Claude、Grok、Muse、OpenRouter 等 AI 服务 | proxy |
 | [AppleCN.list](AppleCN.list) | Apple 中国大陆服务及部分国内节点 | direct |
 | [CN.list](CN.list) | 中国大陆网站域名 | direct |
 
@@ -21,6 +21,10 @@ https://raw.githubusercontent.com/zyxingdev/script/main/QuantumultX/rules/CN.lis
 ```
 
 将 `proxy` 替换为配置中实际存在的代理策略或策略组名称。建议按上面顺序放置，让 AI 规则先于国内直连规则匹配；同时检查配置中其他规则的优先级。更新间隔单位为秒。
+
+## NotebookLM 地区提示
+
+AI 规则覆盖 `notebook.google`、`notebook.google.com` 和旧版 NotebookLM 域名。更新远程资源后，请将 AI 策略选为 Google 支持地区的节点，并确保 AI 规则排在其他 Google 或直连规则之前。使用不带 `?location=unsupported` 的 https://notebook.google/ 重新访问；必要时使用无痕窗口重试。Google 登录及共享资源仍需要可用的 Google 分流规则，节点出口地区、账号资格及 Workspace 管理员设置也会影响访问，规则无法保证解锁。
 
 ## 范围与维护
 
