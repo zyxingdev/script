@@ -1,5 +1,5 @@
 # AI - Quantumult X overseas AI services
-# Updated: 2026-10-29
+# Updated: 2026-11-16
 # References:
 # https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX/OpenAI
 # https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX/Gemini
@@ -26,6 +26,8 @@ HOST,production-openaicom-storage.azureedge.net,proxy
 # Google Gemini / NotebookLM / AI Studio
 HOST-SUFFIX,gemini.google.com,proxy
 HOST-SUFFIX,bard.google.com,proxy
+HOST-SUFFIX,notebook.google,proxy
+HOST-SUFFIX,notebook.google.com,proxy
 HOST-SUFFIX,notebooklm.google.com,proxy
 HOST-SUFFIX,notebooklm.google,proxy
 HOST-SUFFIX,aistudio.google.com,proxy
@@ -86,3 +88,26 @@ HOST-SUFFIX,arena.ai,proxy
 # Google AI service endpoints
 HOST,alkalicore-pa.clients6.google.com,proxy
 HOST,aisandbox-pa.googleapis.com,proxy
+
+# Additional AI services (v2fly category-ai-!cn)
+HOST-SUFFIX,coderabbit.ai,proxy
+HOST-SUFFIX,deepwiki.com,proxy
+HOST-SUFFIX,deepwiki.org,proxy
+HOST-SUFFIX,kimi.ai,proxy
+HOST-SUFFIX,moonshot.ai,proxy
+HOST-SUFFIX,cline.bot,proxy
+HOST-SUFFIX,context7.com,proxy
+HOST-SUFFIX,crewai.com,proxy
+HOST-SUFFIX,devin.ai,proxy
+HOST-SUFFIX,duck.ai,proxy
+HOST-SUFFIX,kiro.dev,proxy
+HOST-SUFFIX,langchain.com,proxy
+HOST-SUFFIX,lmstudio.ai,proxy
+HOST-SUFFIX,minimax.io,proxy
+HOST-SUFFIX,notegpt.io,proxy
+HOST-SUFFIX,novelai.net,proxy
+HOST-SUFFIX,ollama.com,proxy
+HOST-SUFFIX,openclaw.ai,proxy
+HOST-SUFFIX,opencode.ai,proxy
+HOST-SUFFIX,qoder.com,proxy
+HOST-SUFFIX,sider.ai,proxy
