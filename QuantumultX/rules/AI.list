@@ -1,5 +1,5 @@
 # AI - Quantumult X overseas AI services
-# Updated: 2026-11-16
+# Updated: 2026-12-03
 # References:
 # https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX/OpenAI
 # https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX/Gemini
@@ -22,6 +22,9 @@ HOST,openai-api.arkoselabs.com,proxy
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,proxy
 HOST,openaicomproductionae4b.blob.core.windows.net,proxy
 HOST,production-openaicom-storage.azureedge.net,proxy
+HOST,openaiassets.blob.core.windows.net,proxy
+HOST,host.livekit.cloud,proxy
+HOST,turn.livekit.cloud,proxy
 
 # Google Gemini / NotebookLM / AI Studio
 HOST-SUFFIX,gemini.google.com,proxy
@@ -39,13 +42,33 @@ HOST-SUFFIX,proactivebackend-pa.googleapis.com,proxy
 HOST-SUFFIX,deepmind.com,proxy
 HOST-SUFFIX,deepmind.google,proxy
 HOST-SUFFIX,generativeai.google,proxy
+HOST-SUFFIX,ai.studio,proxy
+HOST,geminiweb-pa.clients.google.com,proxy
+HOST,geminiweb-pa.clients6.google.com,proxy
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com,proxy
+HOST,notebooklm-pa.googleapis.com,proxy
+HOST,notebooklm.googleapis.com,proxy
+HOST,labstailwind.pa.googleapis.com,proxy
+HOST-SUFFIX,jules.google,proxy
+HOST-SUFFIX,jules.google.com,proxy
+HOST-SUFFIX,antigravity.google,proxy
+HOST,antigravity-pa.googleapis.com,proxy
+HOST,antigravity.googleapis.com,proxy
+HOST,cloudaicompanion.googleapis.com,proxy
+HOST,cloudcode-pa.googleapis.com,proxy
+HOST,aicode.googleapis.com,proxy
+HOST,aida.googleapis.com,proxy
 
 # Anthropic Claude
 HOST-SUFFIX,claude.ai,proxy
 HOST-SUFFIX,anthropic.com,proxy
+HOST-SUFFIX,claude.com,proxy
+HOST-SUFFIX,claudeusercontent.com,proxy
 
 # Grok / xAI
 HOST-SUFFIX,grok.com,proxy
+HOST,grok.x.com,proxy
+HOST-SUFFIX,grokipedia.com,proxy
 HOST-SUFFIX,x.ai,proxy
 
 # Meta Muse
@@ -65,6 +88,11 @@ HOST-SUFFIX,cohere.com,proxy
 HOST-SUFFIX,elevenlabs.io,proxy
 HOST-SUFFIX,runwayml.com,proxy
 HOST,copilot.microsoft.com,proxy
+HOST-SUFFIX,githubcopilot.com,proxy
+HOST,copilot-proxy.githubusercontent.com,proxy
+HOST,copilot-workspace.githubnext.com,proxy
+HOST,production-copilot-host-westus.webpubsub.azure.com,proxy
+HOST,copilotprodattachments.blob.core.windows.net,proxy
 
 # Additional AI services
 HOST-SUFFIX,oaistatsig.com,proxy
@@ -111,3 +139,27 @@ HOST-SUFFIX,openclaw.ai,proxy
 HOST-SUFFIX,opencode.ai,proxy
 HOST-SUFFIX,qoder.com,proxy
 HOST-SUFFIX,sider.ai,proxy
+HOST-SUFFIX,agentclientprotocol.com,proxy
+HOST-SUFFIX,anythingllm.com,proxy
+HOST-SUFFIX,artificialanalysis.ai,proxy
+HOST-SUFFIX,chutes.ai,proxy
+HOST-SUFFIX,clawhub.ai,proxy
+HOST,coderabbit.gallery.vsassets.io,proxy
+HOST-SUFFIX,commandcode.ai,proxy
+HOST-SUFFIX,diabrowser.com,proxy
+HOST-SUFFIX,diabrowser.engineering,proxy
+HOST-SUFFIX,dreamgen.com,proxy
+HOST,gateway.ai.cloudflare.com,proxy
+HOST-SUFFIX,h2o.ai,proxy
+HOST-SUFFIX,lovart.ai,proxy
+HOST-SUFFIX,magnific.com,proxy
+HOST-SUFFIX,mozilla.ai,proxy
+HOST-SUFFIX,nousresearch.com,proxy
+HOST-SUFFIX,openspec.dev,proxy
+HOST-SUFFIX,plannotator.ai,proxy
+HOST-SUFFIX,spicywriter.com,proxy
+HOST-SUFFIX,syntx.ai,proxy
+HOST-SUFFIX,talkai.info,proxy
+HOST-SUFFIX,tapnow.ai,proxy
+HOST-SUFFIX,tripo3d.ai,proxy
+HOST-SUFFIX,typesafe.ai,proxy

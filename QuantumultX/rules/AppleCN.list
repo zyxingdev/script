@@ -1,10 +1,11 @@
 # AppleCN - Apple 中国大陆专用服务域名
 # Source: https://ruleset.skk.moe/List/non_ip/apple_cn.conf
 # Project: https://github.com/SukkaW/Surge
-# Source mirror blob: 04bdff758eb657e0b54a989733efd9a116fb9306
+# Source mirror: https://github.com/SukkaLab/ruleset.skk.moe
+# Source mirror blob: a09b72145abd5d0d5afb84fd228c50812fb931bd
 # License: AGPL-3.0 https://github.com/SukkaW/Surge/blob/master/LICENSE
 # Additional China endpoints: https://github.com/ppmina/Quantumult_X-rules/blob/release/ruleset/apple.txt
-# Source updated: 2026-08-05; checked 2026-11-16; revised 2026-10-29
+# Source updated: 2026-11-30; checked 2026-12-03; revised 2026-10-29
 # Use force-policy=direct when importing this remote filter.
 HOST-SUFFIX,apple.com.cn,DIRECT
 HOST-SUFFIX,cn.apple.com,DIRECT

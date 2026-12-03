@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/zyxingdev/script/main/QuantumultX/rules/AppleC
 https://raw.githubusercontent.com/zyxingdev/script/main/QuantumultX/rules/CN.list, tag=CN, force-policy=direct, update-interval=86400, opt-parser=false, enabled=true
 ```
 
-将 `proxy` 替换为配置中实际存在的代理策略或策略组名称。建议按上面顺序放置，让 AI 规则先于国内直连规则匹配；同时检查配置中其他规则的优先级。更新间隔单位为秒。
+将 `proxy` 替换为配置中实际存在的代理策略或策略组名称。建议按上面顺序放置，让 AI 规则先于国内直连规则匹配；同时检查配置中其他规则的优先级。例如，ChatGPT 和 GitHub Copilot 的部分 Azure 存储端点也会命中 CN 中的 `windows.net` 后缀规则。更新间隔单位为秒。
 
 ## NotebookLM 地区提示
 
@@ -31,7 +31,7 @@ AI 规则覆盖 `notebook.google`、`notebook.google.com` 和旧版 NotebookLM �
 - AI 规则以服务专属域名为主，登录、共享 CDN 和嵌入其他网站的功能可能需要额外规则。X 网站内的 Grok 不会仅凭此列表单独识别。
 - AppleCN 包含中国大陆专用域名和部分国内可用的 Apple 服务节点，并非全部 Apple 服务。
 - CN 包含域名规则，不包含国内 IP 地址段；域名与服务归属可能随时间变化。
-- 2026-11-16 核对了 AppleCN 上游，专用域名未变化；CN 同步了 v2fly geolocation-cn 中未覆盖的显式普通域名。v2fly 的 include、正则、精确域名及属性过滤未自动展开。
+- 2026-12-03 补充了 ChatGPT 语音、NotebookLM API、Claude、GitHub Copilot 等 AI 服务的域名。AppleCN 已核对 Sukka 发布的专用域名。CN 同步了 v2fly geolocation-cn 中未覆盖的显式普通域名，保留了已迁至物流分类的 `mykuaidi.com`。CN 同步范围限于上游主文件的普通域名条目。
 - 这些文件是手动整理的快照。QX 定期刷新的是本仓库文件，并不会自动同步上游变化；规则来源记录在各文件开头。
 
 ## 来源与许可证

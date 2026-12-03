@@ -7,7 +7,8 @@
 # Additional source: https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-cn
 # Only explicit plain domains imported; see CN-V2FLY.LICENSE.
 # Revised 2026-11-16; redundant exact and suffix rules removed.
-# v2fly geolocation-cn blob: 013b6b9a00e330ea2557573e852b552f19f43869; explicit plain domains only.
+# v2fly geolocation-cn blob: d5805c746700a569f8c0c90ea0eacc676191854e; explicit plain domains only.
+# v2fly domains refreshed 2026-12-03.
 # IP and user-agent rules are excluded. Use force-policy=direct.
 HOST,analytics.strava.com,direct
 HOST,blzddist1-a.akamaihd.net,direct
@@ -4453,3 +4454,52 @@ HOST-SUFFIX,zzzcaculator.top,direct
 HOST-SUFFIX,zzzmap.com,direct
 HOST-SUFFIX,bdcat.top,direct
 HOST-SUFFIX,bdmozon.com,direct
+
+# Additional v2fly domains (2026-12-03)
+HOST-SUFFIX,95ykf.com,direct
+HOST-SUFFIX,96225.com,direct
+HOST-SUFFIX,bjsubway.com,direct
+HOST-SUFFIX,chanpay.com,direct
+HOST-SUFFIX,cloudpnr.com,direct
+HOST-SUFFIX,cyctapp.com,direct
+HOST-SUFFIX,deli-tools.com,direct
+HOST-SUFFIX,delicloud.com,direct
+HOST-SUFFIX,echooai.com,direct
+HOST-SUFFIX,eebbk.com,direct
+HOST-SUFFIX,eebbk.net,direct
+HOST-SUFFIX,everisker.com,direct
+HOST-SUFFIX,fazhipro.com,direct
+HOST-SUFFIX,fmetro.net,direct
+HOST-SUFFIX,fzmtr.com,direct
+HOST-SUFFIX,gdpass.com,direct
+HOST-SUFFIX,gzmtr.cc,direct
+HOST-SUFFIX,gzmtr.com,direct
+HOST-SUFFIX,gzmtrticket.com,direct
+HOST-SUFFIX,gzyct.com,direct
+HOST-SUFFIX,hmhpay.com,direct
+HOST-SUFFIX,huifu.com,direct
+HOST-SUFFIX,hzmetro.com,direct
+HOST-SUFFIX,hzmetro.net,direct
+HOST-SUFFIX,i-amtr.com,direct
+HOST-SUFFIX,icc.link,direct
+HOST-SUFFIX,jslink.com,direct
+HOST-SUFFIX,lingnanpass.com,direct
+HOST-SUFFIX,meiqiacloud.com,direct
+HOST-SUFFIX,meiqiausercontent.com,direct
+HOST-SUFFIX,mucfc.com,direct
+HOST-SUFFIX,okii.com,direct
+HOST-SUFFIX,robam.com,direct
+HOST-SUFFIX,saasfz.com,direct
+HOST-SUFFIX,sekorm.com,direct
+HOST-SUFFIX,shenzhenmc.com,direct
+HOST-SUFFIX,shoprobam.com,direct
+HOST-SUFFIX,szlhtram.com,direct
+HOST-SUFFIX,szmc.net,direct
+HOST-SUFFIX,umfintech.com,direct
+HOST-SUFFIX,umpay.com,direct
+HOST-SUFFIX,xeknow.com,direct
+HOST-SUFFIX,xiaoeknow.com,direct
+HOST-SUFFIX,xmecard.com,direct
+HOST-SUFFIX,xmgdjt.net,direct
+HOST-SUFFIX,xn--ces58mzziik1c.com,direct
+HOST-SUFFIX,yoyoticket.com,direct
