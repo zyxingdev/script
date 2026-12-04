@@ -4,9 +4,15 @@
 
 没有广告不等于重写一定生效；京东也可能根据缓存、设备和服务端策略决定是否展示开屏。
 
+## 京东 16.2.0 兼容尝试
+
+正式资源现通过远程脚本处理 client.action 的明文和 Base64 JSON 响应。脚本仅在响应具有开屏图片数组和展示次数等特征时清理图片，其他响应原样放行。此版本没有 16.2.0 的抓包或实机验证，效果取决于京东实际返回的接口和字段。参考 [京东新协议适配项目](https://github.com/zbsdsb/loon-adblock-plugins)。
+
+刷新 QX 中已有的重写资源，确认允许加载远程脚本，然后清理京东缓存并完全退出 App 后重新启动。
+
 ## 根据 2026-09-11 抓包补充的规则
 
-这次抓包显示，当前京东版本的启动请求是：
+当时的抓包显示启动请求是：
 
 - `POST https://api.m.jd.com/client.action?`
 - `functionId=startup` 在 POST 请求体，不在 URL 查询参数
@@ -37,6 +43,6 @@
 
 - 不要发送 Cookie、Authorization、账户标识或完整带参数 URL；如需响应样本，先去除个人字段。
 - QX body 重写只对非空响应体执行；当前抓取的 `startup` 响应有内容，但它本身没有开屏图片字段。
-- 正式规则仍保留旧的 `start`、`home_launchConfig` 兼容处理；如果京东再次更换接口或素材路径，需要重新抓包适配。
+- 正式规则保留旧的 `start`、`home_launchConfig` 兼容处理；如果京东再次更换接口或素材路径，需要重新抓包适配。
 
 依据：[QX 官方配置](https://github.com/crossutility/Quantumult-X/blob/master/sample.conf)、[官方脚本示例](https://github.com/crossutility/Quantumult-X/blob/master/sample-rewrite-with-script.js)。

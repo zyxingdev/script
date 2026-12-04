@@ -1,12 +1,12 @@
-# 京东 App 开屏广告清理（Quantumult X 原生重写）
-# 版本：2026-09-11
-# 状态：已按 2026-09-11 的脱敏 HTTP 抓取补充当前素材域名。
+# 京东 App 开屏广告清理（Quantumult X 重写）
+# 版本：2026-12-04
+# 状态：增加明文及 Base64 响应兼容，京东 16.2.0 待实机验证。
 # 导入：作为 QX「重写资源」使用，资源解析器关闭（opt-parser=false）。
 # 前提：开启重写与 MitM，安装并完全信任 QX 的 CA 证书。
 # 请先停用旧的京东开屏重写，避免相同接口被其他规则优先匹配。
 # 启用后在京东内清理缓存，再彻底退出并重新打开；本地已缓存素材无法由网络重写直接删除。
-# 无外部 JS 依赖；需要 QX 支持 jsonjq-response-body。
-# 覆盖范围：URL 查询参数中的 start / home_launchConfig，以及两个已知开屏素材路径。
+# client.action 响应由本仓库远程脚本处理；旧规则需要 QX 支持 jsonjq-response-body。
+# 覆盖范围：client.action 中可识别的开屏响应、home_launchConfig 和已知素材路径。
 # 当前抓取中的 startup 响应只有 deviceLevel，开屏素材由后续图片请求提供，因此直接拦截该素材路径。
 # 接口依据：
 # https://gist.github.com/blackmatrix7/281d382cf84d0ada343f56244e8dcd3c
@@ -15,13 +15,16 @@
 
 hostname = api.m.jd.com, m.360buyimg.com, quic.360buyimg.com
 
-# 1. 清空 start 响应的开屏图片，保留其他启动配置；兼容查询参数顺序变化。
-^https?://api\.m\.jd\.com/(?=[^#]*[?&]functionId=start(?:&|$))[^#]*$ url jsonjq-response-body 'if type == "object" then .images = [] | .showTimesDaily = 0 else . end'
-
-# 2. 拦截另一条已知启动配置接口。
+# home_launchConfig 必须排在通用 client.action 脚本之前。
 ^https?://api\.m\.jd\.com/(?=[^#]*[?&]functionId=home_launchConfig(?:&|$))[^#]*$ url reject-dict
 
-# 3. 已知开屏素材路径兜底。不扩大为整个图片域名，以免影响商品图片。
+# 识别开屏响应的 images 和 showTimesDaily，支持明文及 Base64。
+^https?://api\.m\.jd\.com/client\.action(?:\?[^#]*)?$ url script-response-body https://raw.githubusercontent.com/zyxingdev/script/main/QuantumultX/JD/JD_remove_ads.js
+
+# 兼容其他路径上的旧 start 响应的开屏图片，保留其他启动配置；兼容查询参数顺序变化。
+^https?://api\.m\.jd\.com/(?=[^#]*[?&]functionId=start(?:&|$))[^#]*$ url jsonjq-response-body 'if type == "object" then .images = [] | .showTimesDaily = 0 else . end'
+
+# 已知开屏素材路径兜底。不扩大为整个图片域名，以免影响商品图片。
 # 该路径按尺寸识别，无法保证只承载广告；如发现相应尺寸的正常图片缺失，禁用此条。
 ^https?://m\.360buyimg\.com/mobilecms/s1125x2436_jfs/ url reject-200
 
