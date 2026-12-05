@@ -1,6 +1,6 @@
 # script
 
-个人自用的用户脚本、Quantumult X 重写片段和 Stash 覆写，按运行环境分类存放。
+个人自用的用户脚本和 Quantumult X 重写片段，按运行环境分类存放。
 
 ## 资源导航
 
@@ -11,8 +11,6 @@
 | 用户脚本 | [Cloudflare Checkbox Helper](Scripts/cf-checkbox-helper.user.js) | 尝试点击可访问的验证复选框，不保证通过 | [安装与限制](Scripts/docs/cf-checkbox-helper.md) |
 | Quantumult X | [AI、AppleCN 和国内网站分流规则](QuantumultX/rules/README.md) | 按域名分流 AI、Apple 中国服务和国内网站 | [订阅与策略](QuantumultX/rules/README.md) |
 | Quantumult X | [京东去广告](QuantumultX/JD/JD_remove_ads.QX.snippet) | 京东 iOS 开屏及部分横幅广告过滤 | [安装与诊断](QuantumultX/JD/README.md) |
-| Stash | [Bilibili 去广告](Stash/Bilibili/Bilibili_remove_ads.stoverride) | 去广告，并调整历史记录相关域名处理 | [安装与说明](Stash/Bilibili/README.md) |
-| Stash | [Google 重定向](Stash/Google/Google.stoverride) | 搜索与地图请求从 `.cn` 重定向到 `.com` | [安装与说明](Stash/Google/README.md) |
 
 安装地址、订阅链接及各项目限制见对应使用说明。
 
@@ -25,9 +23,6 @@
 ├── QuantumultX/            # Quantumult X 资源索引
 │   ├── JD/                 # 京东正式规则、诊断脚本及说明
 │   └── rules/              # AI、AppleCN 和国内网站分流规则
-├── Stash/                  # Stash 资源索引
-│   ├── Bilibili/           # Bilibili 去广告覆写及说明
-│   └── Google/             # Google 重定向覆写及说明
 ├── LICENSE                 # 本仓库许可范围
 ├── LICENSES/               # 许可证文本
 └── THIRD_PARTY_NOTICES.md   # 第三方来源与本地修改记录
