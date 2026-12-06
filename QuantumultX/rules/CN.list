@@ -4502,3 +4502,8 @@ HOST-SUFFIX,xmecard.com,direct
 HOST-SUFFIX,xmgdjt.net,direct
 HOST-SUFFIX,xn--ces58mzziik1c.com,direct
 HOST-SUFFIX,yoyoticket.com,direct
+
+# Additional HuYa domains from blackmatrix7's HuYa.list
+HOST-SUFFIX,huyagame.cn,direct
+HOST-SUFFIX,peiwanlu.com,direct
+HOST-SUFFIX,snapplay.com,direct
