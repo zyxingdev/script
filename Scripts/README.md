@@ -10,7 +10,6 @@
 | --- | --- | --- |
 | [AI 网页总结助手 Pro](AI网页总结助手Pro.user.js) | 用户脚本管理器 | 网页总结、问答和导出 |
 | [Cosmos Enhanced for wBlock](cosmos-enhanced-wblock.user.js) | wBlock 用户脚本 | 小宇宙音频与封面下载、搜索及倍速调节 |
-| [Cloudflare Checkbox Helper](cf-checkbox-helper.user.js) | 用户脚本管理器；含 macOS Safari 安装说明 | 尝试点击可访问的 Cloudflare 验证复选框 |
 
 ## AI 网页总结助手 Pro
 
@@ -25,12 +24,6 @@
 [脚本源码](cosmos-enhanced-wblock.user.js) · [安装／更新地址](https://raw.githubusercontent.com/zyxingdev/script/main/Scripts/cosmos-enhanced-wblock.user.js)
 
 上游采用 MIT License，来源及本地修改说明见 [第三方记录](../THIRD_PARTY_NOTICES.md)。
-
-## Cloudflare Checkbox Helper
-
-尝试自动点击脚本可访问的 Cloudflare 验证复选框，每个实例最多点击一次。不绕过验证，也不保证通过；尚未在 macOS Safari 真实验证页面实测。
-
-[脚本源码](cf-checkbox-helper.user.js) · [安装地址](https://raw.githubusercontent.com/zyxingdev/script/main/Scripts/cf-checkbox-helper.user.js) · [安装、工作方式与限制](docs/cf-checkbox-helper.md)
 
 ## 来源与许可证
 
