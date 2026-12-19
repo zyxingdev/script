@@ -1,5 +1,6 @@
 # AI - Quantumult X overseas AI services
-# Updated: 2026-12-03
+# Updated: 2026-12-19
+# v2fly category-ai-!cn blob: 5d0bc2eb5a752f1a6d0cdbe9978c881ce2c4379f
 # References:
 # https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX/OpenAI
 # https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX/Gemini
@@ -163,3 +164,57 @@ HOST-SUFFIX,talkai.info,proxy
 HOST-SUFFIX,tapnow.ai,proxy
 HOST-SUFFIX,tripo3d.ai,proxy
 HOST-SUFFIX,typesafe.ai,proxy
+
+# Additional AI service domains (v2fly, including referenced service lists)
+HOST-SUFFIX,ai.meta.com,proxy
+HOST-SUFFIX,anthropic.team,proxy
+HOST-SUFFIX,bolt.new,proxy
+HOST-SUFFIX,cerebras.ai,proxy
+HOST-SUFFIX,claude.app,proxy
+HOST-SUFFIX,claude.dev,proxy
+HOST-SUFFIX,claude.new,proxy
+HOST-SUFFIX,claude.site,proxy
+HOST-SUFFIX,codeium.com,proxy
+HOST-SUFFIX,codeiumdata.com,proxy
+HOST-SUFFIX,comfy.org,proxy
+HOST-SUFFIX,comfyregistry.org,proxy
+HOST-SUFFIX,copilot-stg.com,proxy
+HOST-SUFFIX,coze.com,proxy
+HOST-SUFFIX,cursor-cdn.com,proxy
+HOST-SUFFIX,cursor.sh,proxy
+HOST-SUFFIX,cursorapi.com,proxy
+HOST-SUFFIX,cursorvm.com,proxy
+HOST-SUFFIX,elevenlabs.com,proxy
+HOST-SUFFIX,elevenlabsusercontent.com,proxy
+HOST-SUFFIX,gemini.gstatic.com,proxy
+HOST-SUFFIX,grokbot.com,proxy
+HOST-SUFFIX,hf.co,proxy
+HOST-SUFFIX,hf.space,proxy
+HOST-SUFFIX,llama.com,proxy
+HOST-SUFFIX,lovable.app,proxy
+HOST-SUFFIX,lovable.dev,proxy
+HOST-SUFFIX,lovableproject.com,proxy
+HOST-SUFFIX,manus.im,proxy
+HOST-SUFFIX,manuscdn.com,proxy
+HOST-SUFFIX,marscode.com,proxy
+HOST-SUFFIX,openai.org,proxy
+HOST-SUFFIX,openaifoundation.org,proxy
+HOST-SUFFIX,openaimerge.com,proxy
+HOST-SUFFIX,perplexity.com,proxy
+HOST-SUFFIX,poecdn.net,proxy
+HOST-SUFFIX,pplx.ai,proxy
+HOST-SUFFIX,qwen.ai,proxy
+HOST-SUFFIX,qwen.com,proxy
+HOST-SUFFIX,qwenlm.ai,proxy
+HOST-SUFFIX,searchgpt.com,proxy
+HOST-SUFFIX,suno.ai,proxy
+HOST-SUFFIX,suno.com,proxy
+HOST-SUFFIX,tabbit.ai,proxy
+HOST-SUFFIX,trae.ai,proxy
+HOST-SUFFIX,undetectable.ai,proxy
+HOST-SUFFIX,v0.app,proxy
+HOST-SUFFIX,v0.dev,proxy
+HOST-SUFFIX,windsurf.build,proxy
+HOST-SUFFIX,youmind.ai,proxy
+HOST-SUFFIX,youmind.com,proxy
+HOST-SUFFIX,youmind.site,proxy

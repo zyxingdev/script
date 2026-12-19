@@ -7,8 +7,8 @@
 # Additional source: https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-cn
 # Only explicit plain domains imported; see CN-V2FLY.LICENSE.
 # Revised 2026-11-16; redundant exact and suffix rules removed.
-# v2fly geolocation-cn blob: d5805c746700a569f8c0c90ea0eacc676191854e; explicit plain domains only.
-# v2fly domains refreshed 2026-12-03.
+# v2fly geolocation-cn blob: 5dd1d1d978aeea0bda48a97c155cfa7d965845b2; explicit plain domains only.
+# v2fly domains refreshed 2026-12-19.
 # IP and user-agent rules are excluded. Use force-policy=direct.
 HOST,analytics.strava.com,direct
 HOST,blzddist1-a.akamaihd.net,direct
@@ -1347,6 +1347,8 @@ HOST-SUFFIX,finzfin.com,direct
 HOST-SUFFIX,fir.im,direct
 HOST-SUFFIX,fixdown.com,direct
 HOST-SUFFIX,fjhps.com,direct
+HOST-SUFFIX,flashcat.cloud,direct
+HOST-SUFFIX,flashduty.com,direct
 HOST-SUFFIX,fliggy.com,direct
 HOST-SUFFIX,fliggy.hk,direct
 HOST-SUFFIX,flxdns.com,direct
