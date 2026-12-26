@@ -1,6 +1,7 @@
 # AI - Quantumult X overseas AI services
-# Updated: 2026-12-19
-# v2fly category-ai-!cn blob: 5d0bc2eb5a752f1a6d0cdbe9978c881ce2c4379f
+# Updated: 2026-12-26
+# v2fly category-ai-!cn blob: 3ec6e1446b673fe8fcec385212f279de8ff5c70a
+# v2fly snapshot: https://github.com/v2fly/domain-list-community/tree/2c22408bf551d648cad456c14499ca7a508e8952/data
 # References:
 # https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX/OpenAI
 # https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX/Gemini
@@ -8,6 +9,8 @@
 # https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
 # Additional references: https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn
 # https://github.com/imetn/SurgeToolkit/blob/main/Rules/ai.list
+# https://github.com/v2fly/domain-list-community/blob/master/data/google-deepmind
+# https://stitch.withgoogle.com/ redirects to https://stitch.google.com/
 # Set force-policy to your preferred proxy policy when importing.
 # Shared login, CDN and embedded services may require additional rules.
 
@@ -35,30 +38,58 @@ HOST-SUFFIX,notebook.google.com,proxy
 HOST-SUFFIX,notebooklm.google.com,proxy
 HOST-SUFFIX,notebooklm.google,proxy
 HOST-SUFFIX,aistudio.google.com,proxy
+HOST-SUFFIX,ai.dev,proxy
 HOST,ai.google.dev,proxy
 HOST,makersuite.google.com,proxy
+HOST,alkalicore-pa.clients.google.com,proxy
+HOST,alkalimakersuite-pa.clients.google.com,proxy
 HOST,alkalimakersuite-pa.clients6.google.com,proxy
+HOST,alkalimakersuiteapplets.pa.clients.google.com,proxy
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,proxy
 HOST-SUFFIX,generativelanguage.googleapis.com,proxy
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,proxy
 HOST-SUFFIX,deepmind.com,proxy
 HOST-SUFFIX,deepmind.google,proxy
+HOST-SUFFIX,gemma.ai,proxy
 HOST-SUFFIX,generativeai.google,proxy
 HOST-SUFFIX,ai.studio,proxy
 HOST,geminiweb-pa.clients.google.com,proxy
 HOST,geminiweb-pa.clients6.google.com,proxy
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,proxy
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,proxy
+HOST,geller-pa.googleapis.com,proxy
+HOST,robinfrontend-pa.googleapis.com,proxy
+HOST,appsgenaiserver-pa.clients.google.com,proxy
+HOST,appsgenaiserver-pa.clients6.google.com,proxy
+HOST,appsgenaiserver-pa.googleapis.com,proxy
 HOST,notebooklm-pa.googleapis.com,proxy
 HOST,notebooklm.googleapis.com,proxy
 HOST,labstailwind.pa.googleapis.com,proxy
 HOST-SUFFIX,jules.google,proxy
 HOST-SUFFIX,jules.google.com,proxy
 HOST-SUFFIX,antigravity.google,proxy
+HOST-SUFFIX,antigravity-unleash.goog,proxy
+HOST-SUFFIX,antigravity.google.com,proxy
+HOST,antigravity.static.usercontent.goog,proxy
 HOST,antigravity-pa.googleapis.com,proxy
 HOST,antigravity.googleapis.com,proxy
 HOST,cloudaicompanion.googleapis.com,proxy
 HOST,cloudcode-pa.googleapis.com,proxy
+HOST,daily-cloudcode-pa.googleapis.com,proxy
+HOST,aicode.clients.google.com,proxy
+HOST,aicode.clients6.google.com,proxy
 HOST,aicode.googleapis.com,proxy
 HOST,aida.googleapis.com,proxy
+
+# Google Labs / Flow / Opal / Stitch
+HOST-SUFFIX,flow.google,proxy
+HOST-SUFFIX,flow.google.com,proxy
+HOST-SUFFIX,labs.google,proxy
+HOST-SUFFIX,labs.google.com,proxy
+HOST-SUFFIX,opal.google,proxy
+HOST-SUFFIX,opal.google.com,proxy
+HOST-SUFFIX,stitch.withgoogle.com,proxy
+HOST,stitch.google.com,proxy
 
 # Anthropic Claude
 HOST-SUFFIX,claude.ai,proxy
@@ -130,6 +161,7 @@ HOST-SUFFIX,crewai.com,proxy
 HOST-SUFFIX,devin.ai,proxy
 HOST-SUFFIX,duck.ai,proxy
 HOST-SUFFIX,kiro.dev,proxy
+HOST-SUFFIX,kling.ai,proxy
 HOST-SUFFIX,langchain.com,proxy
 HOST-SUFFIX,lmstudio.ai,proxy
 HOST-SUFFIX,minimax.io,proxy

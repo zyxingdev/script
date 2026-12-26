@@ -33,6 +33,7 @@ AI 规则覆盖 `notebook.google`、`notebook.google.com` 和旧版 NotebookLM �
 - CN 包含域名规则，不包含国内 IP 地址段；域名与服务归属可能随时间变化。
 - 2026-12-03 补充了 ChatGPT 语音、NotebookLM API、Claude、GitHub Copilot 等 AI 服务的域名。AppleCN 已核对 Sukka 发布的专用域名。CN 同步了 v2fly geolocation-cn 中未覆盖的显式普通域名。CN 同步范围限于上游主文件的普通域名条目。
 - 2026-12-19 核对上游：CN 增加 flashcat.cloud 和 flashduty.com；AI 补充部分上游新增的 AI 服务域名；AppleCN 专用域名内容未变。AI 未全量导入共享平台及归属不明确的域名。CN 保留仍在 blackmatrix7 来源中的 900.la。
+- 2026-12-26 AI 新增 27 条规则，覆盖可灵国际版（`kling.ai`）及 Google AI Studio、Gemini、Antigravity、Flow、Opal、Stitch 等服务。Google 的共享 API 和客户端域名仅按具体主机补充。CN 和 AppleCN 核对后无变动。
 - 这些文件是手动整理的快照。QX 定期刷新的是本仓库文件，并不会自动同步上游变化；规则来源记录在各文件开头。
 
 ## 来源与许可证
